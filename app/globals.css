@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-display: "Thmanyah Serif Display", Georgia, serif;
+  --font-serif-text: "Thmanyah Serif Text", Georgia, serif;
+  --font-sans: "Thmanyah Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-feature-settings: "kern" 1, "liga" 1;
+    text-rendering: optimizeLegibility;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.font-serif-text {
+  font-family: "Thmanyah Serif Text", Georgia, serif;
+}
+
+.font-display {
+  font-family: "Thmanyah Serif Display", Georgia, serif;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "El7ara Cafe — Al Mandarah Guide",
+  "description": "Interactive Google Maps location guide, live Places explorer, and turn-by-turn directions for El7ara Cafe in Al Mandarah Bahri, Alexandria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
